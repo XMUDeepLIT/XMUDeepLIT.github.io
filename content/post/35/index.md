@@ -10,7 +10,7 @@ date: 2026-12-06T00:00:00+08:00
 &emsp;&emsp;CAAI高级会员评选旨在表彰在人工智能领域取得一定成就、对学会发展有显著贡献的会员。根据《中国人工智能学会章程》和《中国人工智能学会高级会员评选工作办法》，学会于今年9月组织开展评选工作，经严格评审产生新一批高级会员。
 
 <figure style="text-align: center;">
-  <img src="1.png" alt="2026年度CAAI新晋高级会员名单" style="width: 75%; height: auto;">
+  <img src="1.png" alt="2026年度CAAI新晋高级会员名单" style="width: 60%; height: auto;">
   <figcaption>2026年度CAAI新晋高级会员名单</figcaption>
 </figure>
 
