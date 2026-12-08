@@ -20,7 +20,7 @@ weight: 2025
 social:
 - icon: envelope
   icon_pack: fas
-  link: 'mailto:marquis128@foxmail.com'
+  link: 'mailto:marquis03@qq.com'
 - icon: google-scholar
   icon_pack: ai
   link: https://scholar.google.com/citations?user=GoceuAsAAAAJ
