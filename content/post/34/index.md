@@ -2,7 +2,7 @@
 title: 课题组1篇论文被 AAAI 2027 录用
 date: 2026-12-02T00:00:00+08:00
 ---
-&emsp;&emsp;AAAI（AAAI Conference on Artificial Intelligence）是由人工智能促进协会（Association for the Advancement of Artificial Intelligence）主办的人工智能领域国际顶级学术会议，也是中国计算机学会（CCF）推荐的 A 类国际学术会议。AAAI 2027 将于 2027 年 2 月 16 日至 23 日在加拿大蒙特利尔的蒙特利尔会议中心举行。
+&emsp;&emsp;AAAI（AAAI Conference on Artificial Intelligence）是由人工智能促进协会（Association for the Advancement of Artificial Intelligence）主办的人工智能领域国际顶级学术会议，也是中国计算机学会（CCF）推荐的 A 类国际学术会议。AAAI 2027 将于 2027 年 2 月 16 日至 23 日在加拿大蒙特利尔的蒙特利尔会议中心举行。本届会议共收到42024篇论文投稿，其中5545篇论文被录用，录用率13.19%。
 
 <!--more-->
 - - -
