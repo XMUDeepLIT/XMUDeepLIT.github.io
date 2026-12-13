@@ -17,9 +17,6 @@ weight: 2025
 # 邮箱的格式是'mailto:你的邮箱',其他的放相应链接即可。
 # 如果想添加其他链接，可以到 https://docs.hugoblox.com/getting-started/page-builder/#icons 上去找图标，或者直接放在下面的详细介绍上
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:guoqima@stu.xmu.edu.cn'
   - icon: github
     icon_pack: fab
     link: https://github.com/Swing1wingS
